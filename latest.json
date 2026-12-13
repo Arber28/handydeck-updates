@@ -1,0 +1,10 @@
+{
+  "version": "2.2.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup.exe",
+  "sha256": "b5dabfa014db0ec956e32c4e0524a2a937319786511dea81a3c66c1747e54ff7",
+  "notes": [
+    "Automatische Updates",
+    "Installierte App statt Browser beim Anstecken",
+    "Notch-Ausgleich"
+  ]
+}
