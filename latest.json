@@ -1,11 +1,9 @@
 {
-  "version": "2.3.0",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.3.0.exe",
-  "sha256": "203eee8f87657a66403a3d66e6c1bfb886d209425e9eca17886c408c79c7749b",
+  "version": "2.4.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.4.0.exe",
+  "sha256": "da3f2f59fa23075c189783a7f35e2b9f0ac660edcff8bfeb53ce81351ed972a5",
   "notes": [
-    "Soundboard: Sounds online suchen, per Link einfügen oder hochladen",
-    "Soundboard-Seite mit einem Klick erstellen, Tasten leuchten während der Sound läuft",
-    "Ausgabe auf beliebiges Gerät, z. B. für Discord (VB-Cable)",
-    "Editor sucht beim Öffnen nach Updates"
+    "Alle Einstellungen, Tasten, Bilder und Sounds als eine Datei sichern",
+    "Sicherung am anderen PC laden (Einstellungen › Sichern & Laden)"
   ]
 }
