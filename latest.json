@@ -1,8 +1,9 @@
 {
-  "version": "2.4.1",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.4.1.exe",
-  "sha256": "dac955fa5bb777c9913680d67f2fbddea333652134398461480984e0caaa5a55",
+  "version": "2.5.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.5.0.exe",
+  "sha256": "2de6a7b9626187d300986791cd74c9f600fe02c09ef187c526013796c94da9f6",
   "notes": [
-    "Neu: Alles verschieben (Design › links/rechts, oben/unten) – passend zur Halterung"
+    "Neu: Handy-Display per Taste ausschalten (Aktion „Handy-Display aus / an“)",
+    "Wieder einschalten: Sonnen-Knopf im Editor oder Tray-Menü"
   ]
 }
