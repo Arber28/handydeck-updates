@@ -1,9 +1,8 @@
 {
-  "version": "2.4.0",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.4.0.exe",
-  "sha256": "da3f2f59fa23075c189783a7f35e2b9f0ac660edcff8bfeb53ce81351ed972a5",
+  "version": "2.4.1",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.4.1.exe",
+  "sha256": "dac955fa5bb777c9913680d67f2fbddea333652134398461480984e0caaa5a55",
   "notes": [
-    "Alle Einstellungen, Tasten, Bilder und Sounds als eine Datei sichern",
-    "Sicherung am anderen PC laden (Einstellungen › Sichern & Laden)"
+    "Neu: Alles verschieben (Design › links/rechts, oben/unten) – passend zur Halterung"
   ]
 }
