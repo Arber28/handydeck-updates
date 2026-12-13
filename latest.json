@@ -1,11 +1,11 @@
 {
-  "version": "2.2.1",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.2.1.exe",
-  "sha256": "93b93127b97a366d88f006f67592267d4a9e14851b9522eb2d176e391e8b13c7",
+  "version": "2.3.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.3.0.exe",
+  "sha256": "203eee8f87657a66403a3d66e6c1bfb886d209425e9eca17886c408c79c7749b",
   "notes": [
-    "Fehlerbehebungen im Editor (Update-Knopf, Raster, Bildschirm-Auswahl)",
-    "Handy: Wischen löst keine Tasten mehr aus",
-    "Sperren-Taste funktioniert",
-    "Stabiler im Dauerbetrieb"
+    "Soundboard: Sounds online suchen, per Link einfügen oder hochladen",
+    "Soundboard-Seite mit einem Klick erstellen, Tasten leuchten während der Sound läuft",
+    "Ausgabe auf beliebiges Gerät, z. B. für Discord (VB-Cable)",
+    "Editor sucht beim Öffnen nach Updates"
   ]
 }
