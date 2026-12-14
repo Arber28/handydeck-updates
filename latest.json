@@ -1,9 +1,8 @@
 {
-  "version": "2.8.3",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.3.exe",
-  "sha256": "634426a6c06cae30dc954e72e9340293044deaa739ecfb8449449d5bbe9747c5",
+  "version": "2.8.4",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.4.exe",
+  "sha256": "cad7b27f49ba40cffc66cda1200d3a8834d28d145c10f78fc801e8a773e0c385",
   "notes": [
-    "Seiten wie ein Karussell: Wischen läuft im Kreis, die nächste Seite folgt dem Finger",
-    "Flüssiger: weniger Neuzeichnen am Handy, schnellere Reaktion beim Drücken"
+    "Wischen rastet sauber ein, ohne kurz zurückzuzucken"
   ]
 }
