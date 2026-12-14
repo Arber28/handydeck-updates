@@ -1,9 +1,8 @@
 {
-  "version": "2.5.1",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.5.1.exe",
-  "sha256": "eb9b85e7f719001fbe771d831f82017a17ba0a4f1a3c014668d96ab207ccedf0",
+  "version": "2.5.2",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.5.2.exe",
+  "sha256": "a94be90e1701a49f846a758347c46f09afcce4377475aea0502ed9f027ba9cef",
   "notes": [
-    "Beim PC-Start: Abfrage „USB verwenden für …“ wird automatisch geschlossen",
-    "Sperrbildschirm (ohne PIN) wird automatisch weggewischt"
+    "Neu: Helligkeit des Handy-Displays im Editor einstellen (Einstellungen › Handy & USB)"
   ]
 }
