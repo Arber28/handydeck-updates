@@ -1,8 +1,9 @@
 {
-  "version": "2.8.0",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.0.exe",
-  "sha256": "c5f5819128b952efe06030bbcf835d5b968b8e0fe669035cbb2c2cbe446c81ee",
+  "version": "2.8.1",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.1.exe",
+  "sha256": "49a2054a0ec94dd910de6b947820d43d2f0bd3bda6c61fa31c18c8bbe4c435bb",
   "notes": [
-    "Neu: Mixer-Seite – Lautstärkeregler zum Wischen (wichtige Apps werden automatisch erkannt) und CPU, Grafikkarte, RAM, Netzwerk auf einen Blick."
+    "Mixer-Seite: OBS-Audioquellen mit Pegel (gelb = richtig, rot = zu laut), Mithören-Taste und Umschalter OBS/PC.",
+    "Netzwerk: Ping, Jitter, Paketverlust und LAN/WLAN."
   ]
 }
