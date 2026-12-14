@@ -1,10 +1,8 @@
 {
-  "version": "2.6.0",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.6.0.exe",
-  "sha256": "6198a0e307c751acf0c7e9a63eff6596bebefb458385682fe1189ff7eafb9472",
+  "version": "2.7.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.7.0.exe",
+  "sha256": "4338bbf2f732080316e393aa7c5dbe2bf903eb44c45a960bc3f8769570685d60",
   "notes": [
-    "Neu: Lautstärke-Seite – jede App einzeln lauter, leiser, stumm (inkl. Mikrofon)",
-    "Neu: Live-Kacheln – Uhrzeit, Datum, CPU, RAM, Spotify-Titel",
-    "Vorlagen über das + bei Seiten"
+    "Neu: Kiosk-Modus – das Deck lässt sich am Handy nicht verlassen (Einstellungen › Handy & USB)"
   ]
 }
