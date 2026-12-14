@@ -1,8 +1,8 @@
 {
-  "version": "2.8.4",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.4.exe",
-  "sha256": "cad7b27f49ba40cffc66cda1200d3a8834d28d145c10f78fc801e8a773e0c385",
+  "version": "2.8.5",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.5.exe",
+  "sha256": "28fcc147f3d457eb8df3ff6ec2192e6158c8f0d7b3129ba69d57af43053a328f",
   "notes": [
-    "Wischen rastet sauber ein, ohne kurz zurückzuzucken"
+    "Wischen: neue Seite rastet ohne Nachrutschen ein"
   ]
 }
