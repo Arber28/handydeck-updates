@@ -1,9 +1,11 @@
 {
-  "version": "2.8.1",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.1.exe",
-  "sha256": "49a2054a0ec94dd910de6b947820d43d2f0bd3bda6c61fa31c18c8bbe4c435bb",
+  "version": "2.8.2",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.2.exe",
+  "sha256": "e61f3d2fcf12c92531d2ee8a6761c83353de3afeb582eb797e48c6a0dc8b8c60",
   "notes": [
-    "Mixer-Seite: OBS-Audioquellen mit Pegel (gelb = richtig, rot = zu laut), Mithören-Taste und Umschalter OBS/PC.",
-    "Netzwerk: Ping, Jitter, Paketverlust und LAN/WLAN."
+    "Neue Vorlage: Streamer-Hauptseite (übernimmt Szenen, Mikro und Kamera aus OBS).",
+    "Live und Aufnahme zeigen die Laufzeit, Stoppen erst mit zweitem Tipp.",
+    "Stream-Gesundheit, Privat-Modus und Kamera an/aus.",
+    "Mixer: Aufteilung springt beim Umschalten OBS/PC nicht mehr."
   ]
 }
