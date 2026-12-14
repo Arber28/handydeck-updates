@@ -1,8 +1,10 @@
 {
-  "version": "2.5.2",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.5.2.exe",
-  "sha256": "a94be90e1701a49f846a758347c46f09afcce4377475aea0502ed9f027ba9cef",
+  "version": "2.6.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.6.0.exe",
+  "sha256": "6198a0e307c751acf0c7e9a63eff6596bebefb458385682fe1189ff7eafb9472",
   "notes": [
-    "Neu: Helligkeit des Handy-Displays im Editor einstellen (Einstellungen › Handy & USB)"
+    "Neu: Lautstärke-Seite – jede App einzeln lauter, leiser, stumm (inkl. Mikrofon)",
+    "Neu: Live-Kacheln – Uhrzeit, Datum, CPU, RAM, Spotify-Titel",
+    "Vorlagen über das + bei Seiten"
   ]
 }
