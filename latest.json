@@ -1,9 +1,9 @@
 {
-  "version": "2.5.0",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.5.0.exe",
-  "sha256": "2de6a7b9626187d300986791cd74c9f600fe02c09ef187c526013796c94da9f6",
+  "version": "2.5.1",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.5.1.exe",
+  "sha256": "eb9b85e7f719001fbe771d831f82017a17ba0a4f1a3c014668d96ab207ccedf0",
   "notes": [
-    "Neu: Handy-Display per Taste ausschalten (Aktion „Handy-Display aus / an“)",
-    "Wieder einschalten: Sonnen-Knopf im Editor oder Tray-Menü"
+    "Beim PC-Start: Abfrage „USB verwenden für …“ wird automatisch geschlossen",
+    "Sperrbildschirm (ohne PIN) wird automatisch weggewischt"
   ]
 }
