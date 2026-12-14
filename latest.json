@@ -1,11 +1,9 @@
 {
-  "version": "2.8.2",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.2.exe",
-  "sha256": "e61f3d2fcf12c92531d2ee8a6761c83353de3afeb582eb797e48c6a0dc8b8c60",
+  "version": "2.8.3",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.3.exe",
+  "sha256": "634426a6c06cae30dc954e72e9340293044deaa739ecfb8449449d5bbe9747c5",
   "notes": [
-    "Neue Vorlage: Streamer-Hauptseite (übernimmt Szenen, Mikro und Kamera aus OBS).",
-    "Live und Aufnahme zeigen die Laufzeit, Stoppen erst mit zweitem Tipp.",
-    "Stream-Gesundheit, Privat-Modus und Kamera an/aus.",
-    "Mixer: Aufteilung springt beim Umschalten OBS/PC nicht mehr."
+    "Seiten wie ein Karussell: Wischen läuft im Kreis, die nächste Seite folgt dem Finger",
+    "Flüssiger: weniger Neuzeichnen am Handy, schnellere Reaktion beim Drücken"
   ]
 }
