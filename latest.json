@@ -1,8 +1,8 @@
 {
-  "version": "2.7.0",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.7.0.exe",
-  "sha256": "4338bbf2f732080316e393aa7c5dbe2bf903eb44c45a960bc3f8769570685d60",
+  "version": "2.8.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.0.exe",
+  "sha256": "c5f5819128b952efe06030bbcf835d5b968b8e0fe669035cbb2c2cbe446c81ee",
   "notes": [
-    "Neu: Kiosk-Modus – das Deck lässt sich am Handy nicht verlassen (Einstellungen › Handy & USB)"
+    "Neu: Mixer-Seite – Lautstärkeregler zum Wischen (wichtige Apps werden automatisch erkannt) und CPU, Grafikkarte, RAM, Netzwerk auf einen Blick."
   ]
 }
