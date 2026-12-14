@@ -1,8 +1,9 @@
 {
-  "version": "2.8.6",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.6.exe",
-  "sha256": "c51d0ebb1f01069bafccc8780e9f8abf4056e5a88b5ac03a76f887f5ebf2855e",
+  "version": "2.8.7",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.7.exe",
+  "sha256": "3eedc49807ac589fba10672aad74558bd860ffd4e780cc50dfb76d7ac6967c5a",
   "notes": [
-    "Aktive Tasten leuchten gleichmäßig rundum"
+    "Aktive Tasten leuchten gleichmäßig rundum",
+    "Keine Verbindungspunkte mehr unten links"
   ]
 }
