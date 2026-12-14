@@ -1,9 +1,14 @@
 {
-  "version": "2.8.7",
-  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.8.7.exe",
-  "sha256": "3eedc49807ac589fba10672aad74558bd860ffd4e780cc50dfb76d7ac6967c5a",
+  "version": "2.9.0",
+  "url": "https://raw.githubusercontent.com/Arber28/handydeck-updates/main/HandyDeck-Setup-2.9.0.exe",
+  "sha256": "0b0eb0341fe31fccdcca7fb30d8191e8138ead3828b0c1417483839e989e0c15",
   "notes": [
-    "Aktive Tasten leuchten gleichmäßig rundum",
-    "Keine Verbindungspunkte mehr unten links"
+    "Fehlermeldungen von Tasten erscheinen jetzt am Handy",
+    "Live/Aufnahme leuchten nicht mehr weiter, wenn OBS beendet wird",
+    "Mikro-/Szenen-Status lädt auch, wenn OBS gerade erst startet",
+    "App am Handy wird zuverlässig erkannt (Autostart, Kiosk-Modus)",
+    "Seitenwechsel per Taste gleitet wie beim Wischen",
+    "Mixer-Seite passt sich dem Design an (hell/dunkel)",
+    "Editor: Einstellungen in klare Gruppen, Warnung bei Tasten mit gelöschten OBS-Szenen"
   ]
 }
